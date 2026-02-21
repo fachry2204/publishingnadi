@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+frontend_dist/
+
+# Environment variables
+.env
+backend/.env
+
+# Uploads and user-generated files
+backend/uploads/
+uploads/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Editor/IDE
+.vscode/
+
+# Coverage, temp
+coverage/
+*.local
+
+# Trae IDE metadata
+.trae/
